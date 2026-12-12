@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11 05:00:06",
+  "generated_at": "2026-12-12 04:46:21",
   "data_source": "stooq daily csv; TWSE/TPEx compatible symbol fallback",
   "sector_ranking": [
     {
@@ -162,67 +162,67 @@
     {
       "stock_id": "2376",
       "stock_name": "技嘉",
-      "error": "無法抓取 2376 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=2376.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b913075410>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 2376 日線資料: 404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=2376.two&i=d"
     },
     {
       "stock_id": "4931",
       "stock_name": "新盛力",
-      "error": "無法抓取 4931 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=4931.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b913060a10>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 4931 日線資料: 404 Client Error: Not Found for url: https://stooq.com/q/d/l/?s=4931.two&i=d"
     },
     {
       "stock_id": "6781",
       "stock_name": "AES-KY",
-      "error": "無法抓取 6781 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=6781.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b913050610>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 6781 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=6781.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d302634d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "2301",
       "stock_name": "光寶科",
-      "error": "無法抓取 2301 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=2301.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b913096090>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 2301 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=2301.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d30250e10>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "2308",
       "stock_name": "台達電",
-      "error": "無法抓取 2308 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=2308.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b913063850>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 2308 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=2308.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d30273810>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "3017",
       "stock_name": "奇鋐",
-      "error": "無法抓取 3017 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3017.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b91309aed0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 3017 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3017.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d302410d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "3324",
       "stock_name": "雙鴻",
-      "error": "無法抓取 3324 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3324.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b913096110>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 3324 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3324.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d30262f50>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "3653",
       "stock_name": "健策",
-      "error": "無法抓取 3653 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3653.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b9130a6e50>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 3653 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3653.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d30253890>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "3037",
       "stock_name": "欣興",
-      "error": "無法抓取 3037 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3037.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b9130b0550>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 3037 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3037.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d3027d050>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "8046",
       "stock_name": "南電",
-      "error": "無法抓取 8046 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=8046.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b9130b01d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 8046 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=8046.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d302774d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "3189",
       "stock_name": "景碩",
-      "error": "無法抓取 3189 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3189.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b9130a41d0>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 3189 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=3189.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d3028dd90>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "8358",
       "stock_name": "金居",
-      "error": "無法抓取 8358 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=8358.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b9130a6390>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 8358 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=8358.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d3027fb90>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     },
     {
       "stock_id": "2383",
       "stock_name": "台光電",
-      "error": "無法抓取 2383 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=2383.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x76b9130b1190>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
+      "error": "無法抓取 2383 日線資料: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=2383.two&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(host='stooq.com', port=443) at 0x7d0d30276d50>, 'Connection to stooq.com timed out. (connect timeout=20)'))"
     }
   ],
   "disclaimer": "本資料僅供盤後市場結構觀測，不構成投資建議。"
